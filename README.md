@@ -19,11 +19,20 @@ I mostly write Java, Python, Go and TypeScript. I also spend time with Linux, Do
 ## GitHub activity
 
 <p align="center">
+  <img src="./assets/stats.svg" alt="GitHub stats" />
+  <img src="./assets/languages.svg" alt="Top languages" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=bhaveshGhanchi&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaveshGhanchi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="./assets/snake.svg" alt="Contribution snake" />
 </p>
 
 ## Tools I use
