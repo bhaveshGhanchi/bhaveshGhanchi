@@ -16,6 +16,22 @@ I mostly write Java, Python, Go and TypeScript. I also spend time with Linux, Do
 - **[NimbusKV](https://github.com/bhaveshGhanchi/NimbusKV)** - a replicated key-value store in Go with Raft-style leader election and majority writes. Standard library only.
 - **[PrepLoop](https://github.com/bhaveshGhanchi/PrepLoop)** - an interview prep workspace I built for coding practice, system design and behavioral stories. [Live](https://prep-loop-two.vercel.app)
 
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=bhaveshGhanchi&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaveshGhanchi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+</p>
+
+## Tools I use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,go,ts,react,nextjs,nodejs,docker,linux,git,postgres,mongodb,redis,grafana,prometheus&theme=dark" alt="Tech stack" />
+</p>
+
 ---
 
 Right now I'm learning more about network systems, observability and AI infrastructure, and I want to start contributing to open source regularly.
