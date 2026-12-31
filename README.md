@@ -1,38 +1,23 @@
-# Hey!
+# Hey, I'm Bhavesh
 
-I'm **Bhavesh**. Master's in CS at USC, based in Los Angeles.
+I finished my Master's in Computer Science at USC in 2026 and I'm based in California.
 
-I started out making full-stack apps. Then I got curious about what happens after you hit send: why a request is slow, what packet loss actually does, how a cluster keeps going when one machine dies. Now I bounce between shipping products and poking at systems.
+I started with full-stack apps, but over time I got more interested in what happens behind the scenes. Why is a request slow? What does packet loss actually do to a connection? How does a system keep working when one machine goes down? Most of my recent projects come from questions like these.
 
-**Java · Python · Go · TypeScript** · Docker and Linux when I can.
+I mostly write Java, Python, Go and TypeScript. I also spend time with Linux, Docker and OpenTelemetry.
 
-[LinkedIn](https://linkedin.com/in/bhaveshghanchi) · [Email](mailto:bhaveshghanchi27@gmail.com) · [dev.to](https://dev.to/bhaveshghanchi)
-
----
-
-## Pinned work
-
-[![LEAP](https://github.com/bhaveshGhanchi/bhaveshGhanchi/blob/main/assets/leap.svg?raw=true)](https://github.com/bhaveshGhanchi/leap)
-[![NimbusKV](https://github.com/bhaveshGhanchi/bhaveshGhanchi/blob/main/assets/nimbuskv.svg?raw=true)](https://github.com/bhaveshGhanchi/NimbusKV)
-[![PrepLoop](https://github.com/bhaveshGhanchi/bhaveshGhanchi/blob/main/assets/preploop.svg?raw=true&v=2)](https://github.com/bhaveshGhanchi/PrepLoop)
-[![OTAS](https://github.com/bhaveshGhanchi/bhaveshGhanchi/blob/main/assets/otas.svg?raw=true)](https://github.com/bhaveshGhanchi/otas)
-
-- **[LEAP](https://github.com/bhaveshGhanchi/leap)** — TCP-style reliable transfer over UDP in Java. Sliding window, retries, congestion control, SHA-256 check. [Blog](https://dev.to/bhaveshghanchi/building-tcp-from-scratch-16-why-bother-when-tcp-exists-3aom).
-- **[NimbusKV](https://github.com/bhaveshGhanchi/NimbusKV)** — replicated key-value store in Go. Three nodes, leader election, majority writes. Standard library only.
-- **[PrepLoop](https://github.com/bhaveshGhanchi/PrepLoop)** — A full-stack interview preparation workspace for deliberate coding practice, system design, and behavioral storytelling. [Live](https://prep-loop-bhavesh-projects-108.vercel.app).
-- **[OTAS](https://github.com/bhaveshGhanchi/otas)** — watch agents: what they did, where they failed, what they cost.
+[LinkedIn](https://linkedin.com/in/bhaveshghanchi) · [Portfolio](https://portfolio-ten-fawn-43.vercel.app)
 
 ---
 
-## Commits
+## Things I've built
 
-![GitHub stats](https://github.com/bhaveshGhanchi/bhaveshGhanchi/blob/main/assets/stats.svg?raw=true)
-![Top languages](https://github.com/bhaveshGhanchi/bhaveshGhanchi/blob/main/assets/languages.svg?raw=true)
-
-![Contribution snake](https://github.com/bhaveshGhanchi/bhaveshGhanchi/blob/main/assets/snake.svg?raw=true)
+- **[LEAP](https://github.com/bhaveshGhanchi/leap)** - a TCP-style reliable transport protocol over UDP in Java, with sliding window, retries, congestion control and SHA-256 checks.
+- **[NimbusKV](https://github.com/bhaveshGhanchi/NimbusKV)** - a replicated key-value store in Go with Raft-style leader election and majority writes. Standard library only.
+- **[PrepLoop](https://github.com/bhaveshGhanchi/PrepLoop)** - an interview prep workspace I built for coding practice, system design and behavioral stories. [Live](https://prep-loop-two.vercel.app)
 
 ---
 
-If you read something and it looks off, tell me. I actually want the review.
+Right now I'm learning more about network systems, observability and AI infrastructure, and I want to start contributing to open source regularly.
 
-Thanks for stopping by.
+If you spot something wrong in my code, feel free to tell me. I would rather fix it than not know.
