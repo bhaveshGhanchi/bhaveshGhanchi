@@ -18,27 +18,36 @@ I mostly write Java, Python, Go and TypeScript. I also spend time with Linux, Do
 
 ## GitHub activity
 
-<p align="center">
-  <img src="./assets/stats.svg" alt="GitHub stats" />
-  <img src="./assets/languages.svg" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=bhaveshGhanchi&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaveshGhanchi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="./assets/snake.svg" alt="Contribution snake" />
-</p>
+<table>
+  <tr>
+    <td width="49%" valign="top">
+      <img src="./assets/stats.svg" alt="GitHub stats" width="100%" style="max-width:100%;height:auto;" />
+    </td>
+    <td width="49%" valign="top">
+      <img src="./assets/languages.svg" alt="Top languages" width="100%" style="max-width:100%;height:auto;" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com/?user=bhaveshGhanchi&theme=tokyonight&hide_border=true" alt="Contribution streak" width="100%" style="max-width:100%;height:auto;" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaveshGhanchi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" style="max-width:100%;height:auto;" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./assets/snake.svg" alt="Contribution snake" width="100%" style="max-width:100%;height:auto;" />
+    </td>
+  </tr>
+</table>
 
 ## Tools I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,go,ts,react,nextjs,nodejs,docker,linux,git,postgres,mongodb,redis,grafana,prometheus&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,go,ts,react,nextjs,nodejs,docker,linux,git,postgres,mongodb,redis,grafana,prometheus&theme=dark" alt="Tech stack" height="48" style="max-width:100%;height:auto;" />
 </p>
 
 ---
